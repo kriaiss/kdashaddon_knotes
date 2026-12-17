@@ -1,0 +1,17 @@
+{
+  "name": "kdashaddon knotes",
+  "author": "kriaiss",
+  "version": "1.0.0",
+  "ktools_version": "2.0.0",
+  "description": "scratchpad widget addon for kdash with one-click apple notes export",
+  "readme": "persistent scratchpad widget addon for `kdash` with instant export to apple notes.\n\n**highlights:**\n- **auto-saved draft**: saves your notes automatically as you type and keeps them across restarts\n- **apple notes export**: press `⌘↵`, `⌘s`, or `+ note` to send your draft to apple notes (first line as heading, bullet lines as lists)\n- **context menu**: right-click to save to apple notes, open apple notes, or clear the draft\n\n**requires:** `kshell`, `kshelladdon_kdash` · **dependencies:** none",
+  "preview": "knotes_dark.png",
+  "screenshots": [
+    "knotes_dark.png",
+    "knotes_light.png"
+  ],
+  "dependencies": [],
+  "preserve": [
+    "kdashaddon_knotes.json"
+  ]
+}
